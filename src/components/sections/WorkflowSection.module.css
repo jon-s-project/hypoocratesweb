@@ -1,0 +1,276 @@
+.section {
+  padding: 6rem 3rem;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 32px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  max-width: 1320px;
+  margin: 4rem auto;
+  box-shadow: 0 20px 40px rgba(4, 7, 7, 0.02);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* MINIMAL HEADER ROW */
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 3rem;
+}
+
+.headerLeft {
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1.25rem;
+  background-color: rgba(7, 169, 150, 0.1);
+  color: var(--primary-accent);
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.title {
+  font-size: 2.85rem;
+  font-family: "Safira March", serif;
+  font-weight: 700;
+  color: var(--primary-dark-text);
+  line-height: 1.2;
+}
+
+/* NAV CONTROLS */
+.navControls {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.navArrow {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(4, 7, 7, 0.08);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  color: var(--primary-dark-text);
+}
+
+.navArrow:hover:not(:disabled) {
+  background: var(--primary-accent);
+  color: #ffffff;
+  border-color: var(--primary-accent);
+  box-shadow: 0 4px 12px rgba(7, 169, 150, 0.35);
+}
+
+.navArrow:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* HORIZONTAL SWIPING GRID TRACK */
+.horizontalSwipeTrack {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 1rem 0 2rem;
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.horizontalSwipeTrack::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari and Opera */
+}
+
+/* STEP CARDS */
+.stepCard {
+  flex: 0 0 calc(33.333% - 1.33rem);
+  scroll-snap-align: start;
+  min-width: 320px;
+  min-height: 250px;
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: var(--radius);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow:
+    0 10px 25px rgba(4, 7, 7, 0.01),
+    inset 0 1px 2px rgba(255, 255, 255, 0.6);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+@media (max-width: 992px) {
+  .stepCard {
+    flex: 0 0 calc(50% - 1rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .stepCard {
+    flex: 0 0 100%;
+  }
+}
+
+.stepCardActive {
+  background: #ffffff;
+  border-color: rgba(4, 7, 7, 0.25);
+  box-shadow:
+    0 20px 45px rgba(4, 7, 7, 0.06),
+    inset 0 1px 3px rgba(255, 255, 255, 0.8),
+    0 0 0 1px rgba(4, 7, 7, 0.04);
+}
+
+.stepNumber {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--secondary-text);
+  margin-bottom: 1rem;
+  transition: all 0.3s ease;
+}
+
+.stepNumberActive {
+  color: var(--primary-accent);
+}
+
+.cardTitle {
+  font-size: 1.35rem;
+  margin-bottom: 0.75rem;
+  color: var(--primary-dark-text);
+  font-weight: 600;
+}
+
+.cardDesc {
+  font-size: 0.95rem;
+  color: var(--secondary-text);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* PROGRESS TRACKER */
+.progressTracker {
+  width: 240px;
+  height: 3px;
+  background: rgba(4, 7, 7, 0.06);
+  border-radius: 3px;
+  margin: 3rem auto 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.progressBarFill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background: var(--primary-accent);
+  border-radius: 3px;
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 0 8px rgba(7, 169, 150, 0.6);
+}
+
+/* MINIMAL TEXT INFO */
+.minimalTextWidget {
+  margin-top: auto;
+  padding-top: 1rem;
+  font-size: 0.85rem;
+  color: var(--primary-accent);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+}
+
+.metaText {
+  color: var(--primary-accent);
+  font-weight: 600;
+}
+
+.metaTextList {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  color: var(--primary-accent);
+  font-weight: 600;
+}
+
+.metaSeparator {
+  opacity: 0.4;
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Tablet & Mobile (≤ 768px)
+   ══════════════════════════════════════ */
+@media (max-width: 768px) {
+  .section {
+    padding: 3rem 1.5rem;
+    margin: 2rem 1rem;
+    border-radius: 20px;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .headerRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Small Mobile (≤ 480px)
+   ══════════════════════════════════════ */
+@media (max-width: 480px) {
+  .section {
+    padding: 2rem 1rem;
+    margin: 1.5rem 0.5rem;
+    border-radius: 16px;
+  }
+
+  .title {
+    font-size: 1.65rem;
+  }
+
+  .stepCard {
+    min-width: 0;
+    min-height: 220px;
+    padding: 1.5rem;
+  }
+
+  .cardTitle {
+    font-size: 1.2rem;
+  }
+
+  .cardDesc {
+    font-size: 0.9rem;
+  }
+
+  .progressTracker {
+    width: 160px;
+    margin-top: 2rem;
+  }
+}
