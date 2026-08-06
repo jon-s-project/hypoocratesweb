@@ -562,7 +562,10 @@ export default function DentalSolutionPage() {
                 </div>
                 <p><strong>Primary Function:</strong> {agent.func}</p>
                 <div className={styles.agentInteracts}>
-                  <strong>Interacts With:</strong> <span>{agent.interacts}</span>
+                  <strong>Interacts With:</strong>
+                  {agent.interacts.split(', ').map((ai, idx) => (
+                    <span key={idx} className={styles.aiPill}>{ai}</span>
+                  ))}
                 </div>
               </Card>
             ))}

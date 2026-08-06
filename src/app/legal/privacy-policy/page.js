@@ -1,4 +1,4 @@
-﻿import styles from '../../privacy/page.module.css';
+import styles from '../../privacy/page.module.css';
 import AnimateIn from '@/components/ui/AnimateIn';
 import Link from 'next/link';
 
@@ -114,7 +114,7 @@ export default function PrivacyPolicy() {
       title: '11. Contact & Data Protection Officer',
       content: [
         `If you have any questions about this Privacy Policy or our data practices, please contact us at:`,
-        `**Hypoocrates Privacy Team**\nEmail: privacy@hypoocrates.com\nPostal: Hypoocrates Inc., 350 Fifth Avenue, Suite 7010, New York, NY 10118`,
+        `**Hypoocrates Privacy Team**\nEmail: privacy@hypoocrates.com\nPostal: Hypoocrates Sh.p.k., Rruga Ibrahim Rugova, Sky Tower, Floor 8, Tirana 1001, Albania`,
         `For EU/UK data subjects, our Data Protection Officer (DPO) can be reached at dpo@hypoocrates.com. You also have the right to lodge a complaint with your local supervisory authority.`
       ]
     }
@@ -160,12 +160,7 @@ export default function PrivacyPolicy() {
           {/* Main content */}
           <div className={styles.docContent}>
             <div className={styles.docCard}>
-              <div className={styles.summaryBox}>
-                <span className={styles.summaryIcon}>🔐</span>
-                <div>
-                  <strong>Summary in plain English:</strong> We process patient and clinic data as a HIPAA-compliant Business Associate. We never sell your data. You always retain ownership. We use industry-leading security measures to keep your information safe.
-                </div>
-              </div>
+
 
               {sections.map((section, idx) => {
                 const isFirst = idx === 0;

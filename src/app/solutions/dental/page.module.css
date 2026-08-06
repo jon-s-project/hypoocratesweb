@@ -30,7 +30,10 @@
 }
 
 .badge {
-  display: inline-block;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
   padding: 0.45rem 1.25rem;
   background-color: rgba(7, 169, 150, 0.1);
   color: var(--primary-accent);
@@ -1136,9 +1139,16 @@
   box-shadow: 0 4px 15px rgba(4, 7, 7, 0.01);
 }
 
-.agentInteracts span {
+.aiPill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  background: rgba(7, 169, 150, 0.08);
   color: var(--primary-accent);
-  font-weight: 500;
+  border: 1px solid rgba(7, 169, 150, 0.25);
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.8rem;
 }
 
 @keyframes pulse {

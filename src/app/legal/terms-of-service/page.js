@@ -1,4 +1,4 @@
-﻿import styles from '../../privacy/page.module.css';
+import styles from '../../privacy/page.module.css';
 import AnimateIn from '@/components/ui/AnimateIn';
 import Link from 'next/link';
 
@@ -8,7 +8,7 @@ export default function TermsOfService() {
       id: 'acceptance',
       title: '1. Acceptance of Terms',
       content: [
-        `These Terms of Service ("Terms") constitute a legally binding agreement between you ("Customer", "you", or "your") and Hypoocrates Inc. ("Hypoocrates", "we", "our", or "us") governing your access to and use of the Hypoocrates platform, including all related software, APIs, data tools, mobile applications, and support services (collectively, the "Services").`,
+        `These Terms of Service ("Terms") constitute a legally binding agreement between you ("Customer", "you", or "your") and Hypoocrates Sh.p.k. ("Hypoocrates", "we", "our", or "us") governing your access to and use of the Hypoocrates platform, including all related software, APIs, data tools, mobile applications, and support services (collectively, the "Services").`,
         `By clicking "I Agree", executing an Order Form, or otherwise accessing the Services, you represent that: (a) you have the legal authority to bind yourself or your organization to these Terms; (b) you are at least 18 years of age; and (c) you have read, understood, and agree to be bound by these Terms in full.`,
         `If you are entering into these Terms on behalf of a healthcare organization, clinic, hospital, or other legal entity, you represent and warrant that you have the authority to bind that entity. In such cases, "you" refers to that entity.`,
         `We reserve the right to update these Terms at any time. We will notify you of material changes at least 30 days prior to the effective date of changes via email or in-platform notice. Continued use of the Services after the effective date of changes constitutes your acceptance of the updated Terms.`
@@ -119,9 +119,9 @@ export default function TermsOfService() {
       id: 'dispute-resolution',
       title: '12. Dispute Resolution & Governing Law',
       content: [
-        `**12.1 Governing Law.** These Terms are governed by the laws of the State of New York, United States of America, without regard to its conflict of law principles, unless the Customer is located in the European Economic Area or United Kingdom, in which case the laws of England and Wales apply.`,
+        `**12.1 Governing Law.** These Terms are governed by the laws of Albania, without regard to its conflict of law principles, unless the Customer is located in the European Economic Area or United Kingdom, in which case the laws of England and Wales apply.`,
         `**12.2 Informal Resolution.** Before initiating formal legal proceedings, each party agrees to attempt to resolve disputes informally. A party must provide written notice of the dispute to the other party and both parties agree to negotiate in good faith for at least 30 days.`,
-        `**12.3 Arbitration.** Subject to clause 12.4, any dispute arising from or relating to these Terms shall be resolved by binding arbitration administered by the American Arbitration Association (AAA) under its Commercial Arbitration Rules. The arbitration shall be conducted in English, in New York, New York. Each party shall bear its own costs.`,
+        `**12.3 Arbitration.** Subject to clause 12.4, any dispute arising from or relating to these Terms shall be resolved by binding arbitration. The arbitration shall be conducted in English, in Tirana, Albania. Each party shall bear its own costs.`,
         `**12.4 Exceptions.** Either party may seek emergency injunctive relief in any court of competent jurisdiction to protect its intellectual property, confidential information, or to enforce payment obligations pending arbitration.`,
         `**12.5 Class Action Waiver.** YOU WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION LAWSUIT OR CLASS-WIDE ARBITRATION AGAINST HYPOOCRATES.`
       ]
@@ -135,7 +135,7 @@ export default function TermsOfService() {
         `**13.3 Waiver.** Failure to enforce any provision of these Terms shall not constitute a waiver of our right to enforce that provision or any other provision in the future.`,
         `**13.4 Severability.** If any provision of these Terms is held to be invalid, illegal, or unenforceable, the remaining provisions shall continue in full force and effect.`,
         `**13.5 Assignment.** You may not assign these Terms or your rights hereunder without our prior written consent. We may assign these Terms in connection with a merger, acquisition, or sale of all or substantially all of our assets, with notice to you.`,
-        `**13.6 Notices.** Legal notices to Hypoocrates must be sent in writing to: Hypoocrates Inc., 350 Fifth Avenue, Suite 7010, New York, NY 10118, Attn: Legal Department, or to legal@hypoocrates.com. Notices to you will be sent to the email address on your account.`,
+        `**13.6 Notices.** Legal notices to Hypoocrates must be sent in writing to: Hypoocrates Sh.p.k., Rruga Ibrahim Rugova, Sky Tower, Floor 8, Tirana 1001, Albania, Attn: Legal Department, or to legal@hypoocrates.com. Notices to you will be sent to the email address on your account.`,
         `**13.7 Force Majeure.** Neither party shall be liable for delays or failures in performance resulting from circumstances beyond their reasonable control, including acts of God, natural disasters, governmental actions, cyberattacks, pandemic, or infrastructure failures. The affected party must promptly notify the other party and use commercially reasonable efforts to resume performance.`
       ]
     },
@@ -144,7 +144,7 @@ export default function TermsOfService() {
       title: '14. Contact Information',
       content: [
         `For any questions about these Terms, please contact us at:`,
-        `**Hypoocrates Legal Team**\nEmail: legal@hypoocrates.com\nPhone: +1 (212) 555-0142\nPostal: Hypoocrates Inc., 350 Fifth Avenue, Suite 7010, New York, NY 10118`,
+        `**Hypoocrates Legal Team**\nEmail: legal@hypoocrates.com\nPhone: +355 67 650 6515\nPostal: Hypoocrates Sh.p.k., Rruga Ibrahim Rugova, Sky Tower, Floor 8, Tirana 1001, Albania`,
         `For GDPR-related inquiries (EU/UK customers), contact our Data Protection Officer at dpo@hypoocrates.com.`
       ]
     }
@@ -190,12 +190,7 @@ export default function TermsOfService() {
           {/* Main content */}
           <div className={styles.docContent}>
             <div className={styles.docCard}>
-              <div className={styles.summaryBox}>
-                <span className={styles.summaryIcon}>📄</span>
-                <div>
-                  <strong>Key points:</strong> You retain ownership of all your data. AI outputs must be reviewed by qualified clinicians. A signed BAA is required for PHI processing. Liability is capped at fees paid in the prior 12 months.
-                </div>
-              </div>
+
 
               {sections.map((section, idx) => {
                 const isFirst = idx === 0;

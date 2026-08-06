@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import styles from './page.module.css';
 import AnimateIn from '@/components/ui/AnimateIn';
@@ -135,12 +135,7 @@ export default function CookiePolicy() {
           {/* Main content */}
           <div className={styles.docContent}>
             <div className={styles.docCard}>
-              <div className={styles.summaryBox}>
-                <span className={styles.summaryIcon}>🍪</span>
-                <div>
-                  <strong>Summary in plain English:</strong> We use cookies to keep your account session secure and functional. Essential cookies are mandatory for the platform to work. You can manage other cookies in your browser settings.
-                </div>
-              </div>
+
 
               {sections.map((section, idx) => {
                 const isFirst = idx === 0;

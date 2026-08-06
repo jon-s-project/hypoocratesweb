@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import styles from '../../privacy/page.module.css';
 import AnimateIn from '@/components/ui/AnimateIn';
@@ -97,12 +97,7 @@ export default function GDPRCompliance() {
           {/* Main content */}
           <div className={styles.docContent}>
             <div className={styles.docCard}>
-              <div className={styles.summaryBox}>
-                <span className={styles.summaryIcon}>🇪🇺</span>
-                <div>
-                  <strong>Summary in plain English:</strong> We comply with the European GDPR. We act as a Data Processor for patients and a Data Controller for our registered clinic accounts. EEA users have strong rights to access, correct, and delete their data, overseen by our Data Protection Officer.
-                </div>
-              </div>
+
 
               {sections.map((section, idx) => {
                 const isFirst = idx === 0;

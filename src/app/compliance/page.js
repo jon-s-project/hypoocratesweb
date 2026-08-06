@@ -1,4 +1,4 @@
-﻿import Link from 'next/link';
+import Link from 'next/link';
 import styles from './page.module.css';
 import AnimateIn from '@/components/ui/AnimateIn';
 
@@ -16,12 +16,7 @@ export default function ComplianceCenter() {
       link: '/legal/gdpr-compliance',
       tag: 'European Standard'
     },
-    {
-      title: 'Security Infrastructure',
-      desc: 'Threat detection, access controls, multi-factor authentication, and monitoring details.',
-      link: '/legal/security',
-      tag: 'Infrastructure'
-    },
+
     {
       title: 'Data Protection',
       desc: 'Encryption parameters at rest/transit, database isolation, and zero-retention voice engines.',

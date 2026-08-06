@@ -93,7 +93,7 @@ export default function Footer() {
               <Link href="/legal/data-protection-policy" className={styles.link}>Data Protection</Link>
               <Link href="/legal/hipaa-compliance" className={styles.link}>HIPAA Compliance</Link>
               <Link href="/legal/gdpr-compliance" className={styles.link}>GDPR Compliance</Link>
-              <Link href="/legal/security" className={styles.link}>Security</Link>
+
               <Link href="/compliance" className={styles.link}>Trust Center</Link>
             </div>
           </div>

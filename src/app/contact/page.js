@@ -55,7 +55,7 @@ ${formState.message}`;
       city: 'Tirana',
       flag: '🇦🇱',
       address: 'Rruga Ibrahim Rugova, Sky Tower, Floor 8, Tirana 1001, Albania',
-      phone: '+355 067 650 6515',
+      phone: '+355 67 650 6515',
       email: 'hypoocrates@gmail.com'
     }
   ];

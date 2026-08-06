@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import styles from '../../privacy/page.module.css';
 import AnimateIn from '@/components/ui/AnimateIn';
@@ -175,13 +175,7 @@ export default function HIPAACompliance() {
                 </div>
                 <span>→</span>
               </Link>
-              <Link href="/legal/security" className={styles.relatedLink}>
-                <div>
-                  <strong>Security Infrastructure</strong>
-                  <p>Understand how we secure our servers and databases</p>
-                </div>
-                <span>→</span>
-              </Link>
+
             </div>
           </div>
 
